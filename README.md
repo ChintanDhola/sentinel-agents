@@ -19,6 +19,16 @@ Most AI agent repositories are fragile, synchronous single-agent demos. **Sentin
 ---
 
 ## Architecture Overview
+### UI Preview
+
+#### 1. Multi-Agent Execution & Live Trace
+![Run Workflow](docs/images/run-workflow.png)
+
+#### 2. Human-in-the-Loop (HITL) Escalation Queue
+![Human Review Queue](docs/images/hitl-queue.png)
+
+#### 3. Long-Term Memory (ChromaDB) & Audit Logs (PostgreSQL)
+![Memory & Audit Explorer](docs/images/memory-audit.png)
 
 ```mermaid
 flowchart LR
