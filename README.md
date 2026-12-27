@@ -2,7 +2,7 @@
 
 **Production-ready Supervised Multi-Agent Operations & Research Workflow System** built with **LangGraph 1.x**, **PostgreSQL 17**, **ChromaDB**, **Redis 7**, **Celery 5**, **FastAPI**, and **Streamlit**.
 
-[![CI](https://github.com/ChintanDhola/sentinel-agents/actions/workflows/ci.yml)](https://github.com/ChintanDhola/sentinel-agents/actions/workflows/ci.yml)
+[![CI](https://github.com/ChintanDhola/sentinel-agents/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChintanDhola/sentinel-agents/actions/workflows/ci.yml)
 ![Python 3.12](https://img.shields.io/badge/python-3.12-3776AB?logo=python&logoColor=white)
 ![LangGraph 1.x](https://img.shields.io/badge/LangGraph-1.x-1C3C3C)
 ![FastAPI](https://img.shields.io/badge/FastAPI-0.115+-009688?logo=fastapi&logoColor=white)
