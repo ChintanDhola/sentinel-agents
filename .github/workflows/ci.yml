@@ -12,6 +12,7 @@ permissions:
 concurrency:
   group: ci-${{ github.ref }}
   cancel-in-progress: true
+
 jobs:
   lint-and-test:
     name: Ruff Lint & Pytest (MOCK_LLM=true)
@@ -21,7 +22,7 @@ jobs:
       CHROMA_MODE: ephemeral
       CHROMA_EMBEDDING_PROVIDER: local
       EXECUTION_MODE: inline
-      DATABASE_URL: sqlite:///:memory:
+      DATABASE_URL: "sqlite:///:memory:"
       SEED_DEFAULT_MEMORIES: "false"
       PYTHONDONTWRITEBYTECODE: "1"
 
